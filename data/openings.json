@@ -134,6 +134,22 @@
   "first_seen": "2026-11-12"
  },
  {
+  "key": "watch:university-of-calicut:7c1cbb2d2abd826d",
+  "source": "Watch list",
+  "sector": "State",
+  "institution": "University of Calicut",
+  "title": "Online applications are invited for preparing ranklist for the post of Assistant Professor on contract in Tamil in the CUTEC centres for B.Ed Course. 20-12-2026",
+  "rank": "Assistant Professor",
+  "match": "notice",
+  "matched": [],
+  "closing_date": null,
+  "posts": null,
+  "url": "https://docs.uoc.ac.in/website/vacancies/2026-12-04%2014:35:25_vac2165.pdf",
+  "apply_url": null,
+  "note": "Kerala",
+  "first_seen": "2026-12-05"
+ },
+ {
   "key": "watch:university-of-kashmir:f8035d5a9e51986b",
   "source": "Watch list",
   "sector": "State",
@@ -216,11 +232,11 @@
   "first_seen": "2026-11-12"
  },
  {
-  "key": "watch:utkal-university:c51202a5d428b04e",
+  "key": "watch:utkal-university:926ede4c437b7c18",
   "source": "Watch list",
   "sector": "State",
   "institution": "Utkal University",
-  "title": "17 Deatailed Advt for Asst. Prof. of PRC UU Download",
+  "title": "19 Deatailed Advt for Asst. Prof. of PRC UU Download",
   "rank": "Faculty (rank not stated)",
   "match": "notice",
   "matched": [],
@@ -229,14 +245,14 @@
   "url": "https://utkaluniversity.ac.in/wp-content/uploads/2026/08/Deatailed-Advt-for-Asst.-Prof.-of-PRC-UU.pdf",
   "apply_url": null,
   "note": "Odisha",
-  "first_seen": "2026-12-01"
+  "first_seen": "2026-12-05"
  },
  {
-  "key": "watch:utkal-university:0fa7c2aade68a11d",
+  "key": "watch:utkal-university:ac0fbe1be496bf9a",
   "source": "Watch list",
   "sector": "State",
   "institution": "Utkal University",
-  "title": "19 Indicative Advt for Asst. Prof & Field Investigator PRC UU Download",
+  "title": "21 Indicative Advt for Asst. Prof & Field Investigator PRC UU Download",
   "rank": "Faculty (rank not stated)",
   "match": "notice",
   "matched": [],
@@ -245,6 +261,6 @@
   "url": "https://utkaluniversity.ac.in/wp-content/uploads/2026/08/Indicative-Advt-for-Asst.-Prof-Field-Investigator-PRC-UU.pdf",
   "apply_url": null,
   "note": "Odisha",
-  "first_seen": "2026-12-01"
+  "first_seen": "2026-12-05"
  }
 ]
