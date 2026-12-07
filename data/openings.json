@@ -37,6 +37,25 @@
   "first_seen": "2026-11-24"
  },
  {
+  "key": "wu:2a9881cac3d0d65c",
+  "source": "Whose University?",
+  "sector": "Private",
+  "institution": "Shiv Nadar Institution of Eminence",
+  "title": "Assistant Professor Design / School of Humanities and Social Sciences (SHSS)",
+  "rank": "Assistant Professor",
+  "match": "broad",
+  "matched": [
+   "social science"
+  ],
+  "closing_date": "2026-12-25",
+  "posts": null,
+  "url": "https://snu.edu.in/careers-app/faculty",
+  "apply_url": "https://snu.edu.in/careers/faculty/assistant-professor-11",
+  "note": "Uttar Pradesh",
+  "rolling": false,
+  "first_seen": "2026-12-07"
+ },
+ {
   "key": "wu:dafad2f6164ff538",
   "source": "Whose University?",
   "sector": "Central",
@@ -54,6 +73,25 @@
   "note": "Delhi",
   "rolling": false,
   "first_seen": "2026-11-23"
+ },
+ {
+  "key": "wu:c7e23cfa533e8726",
+  "source": "Whose University?",
+  "sector": "Private",
+  "institution": "Shiv Nadar Institution of Eminence",
+  "title": "Assistant Professor Economics / School of Humanities and Social Sciences (SHSS)",
+  "rank": "Assistant Professor",
+  "match": "broad",
+  "matched": [
+   "social science"
+  ],
+  "closing_date": "2027-01-20",
+  "posts": null,
+  "url": "https://snu.edu.in/careers-app/faculty",
+  "apply_url": "https://snu.edu.in/careers/faculty/assistant-professor-12",
+  "note": "Uttar Pradesh",
+  "rolling": false,
+  "first_seen": "2026-12-07"
  },
  {
   "key": "wu:a54d8488871bd858",
