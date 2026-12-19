@@ -113,6 +113,27 @@
   "first_seen": "2026-11-12"
  },
  {
+  "key": "watch:cotton-university:4ff92dfbc459b1fb",
+  "source": "Watch list",
+  "sector": "State",
+  "institution": "Cotton University",
+  "title": "FACULTY RECRUITMENT 2026",
+  "rank": "Faculty (rank not stated)",
+  "match": "mention",
+  "matched": [
+   "anthropolog",
+   "sociolog",
+   "women stud",
+   "women's stud"
+  ],
+  "closing_date": null,
+  "posts": null,
+  "url": "https://cottonuniversity.ac.in/index_post_details.php?p=2642",
+  "apply_url": null,
+  "note": "Assam",
+  "first_seen": "2026-11-12"
+ },
+ {
   "key": "wu:5718355b1efa5d6b",
   "source": "Whose University?",
   "sector": "Private",
