@@ -180,6 +180,12 @@
   "pdf": true,
   "rolling": false
  },
+ "https://www.kashmiruniversity.net/jobs/3140.pdf": {
+  "chars": 0,
+  "checked": "2027-01-01",
+  "ok": true,
+  "pdf": true
+ },
  "https://www.nls.ac.in/news-events/call-for-applications-assistant-professor-of-law-16-positions-open-across-law-and-social-sciences/": {
   "ad_date": null,
   "chars": 4503,
